@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Cardápio – Posto Allana</title>
+<meta name="claude:search" content="Cardápio digital do Posto Allana, em Cocal da Estação: pizzas, chapas, porções, sushi, combinados, lanches, sucos e drinks. Abas por categoria, busca e animações. Visual preto e laranja. Também conhecido como menu online ou cardápio do restaurante.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+--bg:#0b0d10;--card:#151a20;--line:#262d36;--tx:#f5f1ea;--mut:#a9b0b8;--or:#ff7a1a;--or2:#ffb347}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 70px);scroll-behavior:smooth}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b0d10;--card:#151a20;--line:#262d36;--tx:#f5f1ea;--mut:#a9b0b8}}
+:root[data-theme="dark"]{--bg:#0b0d10;--card:#151a20;--line:#262d36;--tx:#f5f1ea;--mut:#a9b0b8}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#fbf6ef;--card:#fff;--line:#eadfce;--tx:#1b1713;--mut:#6b6258}}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--tx);font:400 15px/1.5 Poppins,system-ui,sans-serif;overflow-x:hidden}
+.hero{position:relative;text-align:center;padding:64px 20px 44px;overflow:hidden}
+.hero:before,.hero:after{content:"";position:absolute;width:340px;height:340px;border-radius:50%;filter:blur(90px);opacity:.35;background:var(--or);animation:drift 12s ease-in-out infinite alternate}
+.hero:before{left:-120px;top:-120px}.hero:after{right:-140px;bottom:-160px;background:var(--or2);animation-delay:-6s}
+@keyframes drift{to{transform:translate(60px,50px) scale(1.2)}}
+.logo{position:relative;z-index:1;display:block;width:200px;max-width:70%;margin:0 auto 18px;animation:rise 1s cubic-bezier(.2,.8,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]) .logo{filter:invert(1)}}
+h1{position:relative;z-index:1;font:800 clamp(40px,11vw,76px)/1 'Playfair Display',serif;letter-spacing:-.02em;animation:rise 1s .2s both}
+h1 span{background:linear-gradient(90deg,var(--or),var(--or2),var(--or));background-size:200%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 4s linear infinite}
+@keyframes shine{to{background-position:200% 0}}
+.sub{position:relative;z-index:1;color:var(--mut);margin-top:10px;animation:rise 1s .4s both}
+.search{position:relative;z-index:1;max-width:420px;margin:22px auto 0;animation:rise 1s .6s both}
+.search input{width:100%;padding:13px 18px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--tx);font:inherit;outline:none}
+.search input:focus{border-color:var(--or);box-shadow:0 0 0 3px #ff7a1a33}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;display:flex;gap:8px;overflow-x:auto;padding:12px 16px;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);scrollbar-width:none}
+nav button{flex:none;padding:9px 16px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--mut);font:600 13px Poppins,sans-serif;cursor:pointer;transition:.25s}
+nav button.on{background:var(--or);border-color:var(--or);color:#fff;transform:scale(1.05)}
+nav button:focus-visible,.search input:focus-visible{outline:2px solid var(--or);outline-offset:2px}
+main{max-width:760px;margin:0 auto;padding:12px 16px 60px}
+section{margin-top:34px}
+h2{font:700 26px 'Playfair Display',serif;display:flex;align-items:center;gap:12px}
+h2:after{content:"";flex:1;height:2px;background:linear-gradient(90deg,var(--or),transparent)}
+.note{color:var(--mut);font-size:13px;margin:4px 0 10px}
+.it{display:flex;justify-content:space-between;gap:14px;padding:13px 0;border-bottom:1px dashed var(--line);opacity:0;transform:translateY(16px);transition:opacity .6s,transform .6s}
+.it.in{opacity:1;transform:none}
+.it b{font-weight:600}.it small{display:block;color:var(--mut);font-size:12.5px}
+.pr{flex:none;font-weight:700;color:var(--or);background:#ff7a1a1c;border-radius:10px;padding:3px 10px;height:fit-content;white-space:nowrap;transition:transform .2s}
+.it:hover .pr{transform:scale(1.1)}
+.hide{display:none}
+.actions{position:relative;z-index:1;display:grid;gap:12px;max-width:420px;margin:28px auto 0}
+.btn{display:flex;align-items:center;gap:14px;padding:16px 20px;border-radius:16px;border:1px solid var(--line);background:var(--card);color:var(--tx);font:600 16px Poppins,sans-serif;text-decoration:none;text-align:left;cursor:pointer;transition:transform .2s,box-shadow .2s;animation:rise .8s both}
+.btn:nth-child(1){animation-delay:.5s}.btn:nth-child(2){animation-delay:.65s}.btn:nth-child(3){animation-delay:.8s}.btn:nth-child(4){animation-delay:.95s}.btn:nth-child(5){animation-delay:1.1s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 10px 24px #ff7a1a33}
+.btn:focus-visible{outline:2px solid var(--or);outline-offset:2px}
+.btn i{font-style:normal;font-size:24px}
+.btn small{display:block;font-weight:400;font-size:12.5px;opacity:.85}
+.btn.m{background:var(--or);border-color:var(--or);color:#fff}
+.btn.w{background:#1faa59;border-color:#1faa59;color:#fff}
+.btn.ig{background:linear-gradient(45deg,#f09433,#dc2743,#bc1888);border-color:transparent;color:#fff}
+.back{position:absolute;left:14px;top:14px;z-index:2;padding:8px 14px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--tx);font:600 13px Poppins,sans-serif;cursor:pointer}
+body.home nav,body.home main,body.home footer,body.home .search,body.home .back{display:none}
+body:not(.home) .actions{display:none}
+body:not(.home) .hero{padding-bottom:30px}
+footer{text-align:center;color:var(--mut);padding:30px 20px 50px;font-size:13px}
+@media (prefers-reduced-motion:reduce){*,:before,:after{animation:none!important;transition:none!important}.it{opacity:1;transform:none}}
+</style>
+</head>
+<body class="home">
+<header class="hero">
+<button class="back" id="back">← Início</button>
+<img class="logo" alt="Posto Allana" src="data:image/png;base64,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">
+<h1 class="t">Bem-vindo</h1>
+<p class="sub">Sabor, tradição e qualidade para todos os momentos.</p>
+<div class="actions" id="home">
+<button class="btn m" id="go"><i>🍽️</i><span>Ver cardápio<small>Pizzas, chapas, sushi e drinks</small></span></button>
+<a class="btn w" href="https://wa.me/5586998319316?text=Ol%C3%A1!%20Vim%20pelo%20card%C3%A1pio%20do%20Posto%20Allana." target="_blank" rel="noopener"><i>💬</i><span>Chame no WhatsApp<small>(86) 99831-9316</small></span></a>
+<a class="btn ig" href="https://www.instagram.com/postoallana.cocal" target="_blank" rel="noopener"><i>📸</i><span>Instagram<small>@postoallana.cocal</small></span></a>
+<a class="btn" href="https://wa.me/5586998319316?text=Ol%C3%A1!%20Quero%20fazer%20uma%20reserva%20de%20hotel." target="_blank" rel="noopener"><i>🏨</i><span>Reserva de hotel<small>Pelo WhatsApp</small></span></a>
+<a class="btn" href="https://complexoallana.pcnetsistemas.com.br/menu" target="_blank" rel="noopener"><i>🛵</i><span>Peça por entrega<small>Abre o site de delivery</small></span></a>
+</div>
+<div class="search"><input id="q" type="search" placeholder="Buscar no cardápio…" aria-label="Buscar no cardápio"></div>
+</header>
+<nav id="nav"></nav>
+<main id="m"></main>
+<footer>Todas as pizzas são servidas em 8 fatias.<br>Gostou ou quer reclamar? O Posto Allana precisa ouvir você.</footer>
+<script>
+var D=[
+["Pizzas",[
+["Pizzas salgadas","Todas em 8 fatias",[["Milho","Molho, mussarela, milho, catupiry, azeitona e orégano","47,00"],["Pan quatro queijos","Mussarela, parmesão, gorgonzola, catupiry","50,00"],["Portuguesa","Presunto, calabresa, pimentão, cebola e ovo","47,00"],["Pepperoni","Mussarela, pepperoni, cebola e azeitona","50,00"],["Portuguesa especial","Presunto, bacon, ovo, ervilha e cebola","50,00"],["Presunto ao bacon","Presunto, bacon, ovo e catupiry","50,00"],["Mussarela","Mussarela, tomate fatiado e orégano","47,00"],["Americana","Presunto, bacon, ovo, palmito e ervilha","50,00"],["Atum","Atum, tomate fatiado e cebola","55,00"],["Brócolis com palmito","Brócolis, palmito, bacon e catupiry","55,00"],["Calabresa","Mussarela, calabresa e cebola","47,00"],["Nordestina","Carne seca e cebola","50,00"],["Frango com catupiry","Frango, catupiry e azeitona","50,00"]]],
+["Pizzas doces","",[["Brigadeiro","Chocolate derretido e granulado","47,00"],["M&M","Chocolate derretido e M&M","50,00"],["Banana suprema","Mussarela, chocolate e banana","47,00"]]],
+["Bordas recheadas","Qualquer sabor por R$ 8,00",[["Chocolate ao leite","","8,00"],["Catupiry","","8,00"],["Cheddar","","8,00"],["Cream cheese","","8,00"],["Mussarela","","8,00"]]]]],
+["Chapas e porções",[
+["Chapas","Acompanham batata frita e arroz",[["Chapa aditivada","Picanha acebolada, anéis de cebola, calabresa","109,90"],["Chapa diesel","Contrafilé acebolado, anéis de cebola, calabresa","99,90"],["Chapa S10","Frango empanado, anéis de cebola, calabresa","89,90"],["Chapa da casa","Contrafilé, frango acebolado, calabresa, batata ou mandioca","99,90"]]],
+["Porções","",[["Picanha acebolada + batata frita","","82,90"],["Contrafilé acebolado + batata frita","","74,90"],["Calabresa acebolada + batata frita","","58,90"],["Filé de frango acebolado + batata frita","","58,90"],["Frango à passarinho + batata frita","","49,90"],["Isca de frango empanado","","48,90"],["Isca de tilápia empanada","","46,90"],["Manjubinha","","20,90"],["Camarão empanado","","72,90"],["Camarão alho e óleo","","72,90"],["Batata frita","","26,90"],["Mini pastel de queijo (8 un)","","22,90"],["Mini salgados (12 un)","","19,90"],["Arroz","","7,90"]]]]],
+["Entradas",[
+["Entradas","",[["Bolinha de salmão à milanesa (10 un)","","34,90"],["Ceviche de salmão (200g)","","29,90"],["Carpaccio de salmão (200g)","","32,90"],["Harumaki","Queijo, legumes ou goiabada com queijo. 3 un: 12,00","4,50"],["Harumaki camarão","Camarão com cream cheese. 3 un: 15,00","5,90"]]],
+["Yakisoba","1 pessoa / 2 pessoas",[["Tradicional","Macarrão, legumes, carne e frango","22,50 / 34,90"],["Camarão especial","Macarrão, camarão, legumes, carne e frango","24,90 / 38,90"]]]]],
+["Sushi",[
+["Temaki","",[["Filadélfia","Salmão cru, cream cheese e cebolinha","21,90"],["Nachos","Salmão cru, doritos, cream cheese","22,90"],["Salmão grelhado","","22,90"],["Salmão empanado","","22,90"],["Temaki hot","Empanado, salmão grelhado, cream cheese","23,90"],["Camarão","Empanado ou pré-cozido","24,90"],["Califórnia","Pepino, manga e kani","20,90"],["Big temaki","Salmão cru ou grelhado","34,90"],["Filadélfia sem arroz","","36,90"],["Temaki hot sem arroz","","42,90"]]],
+["Hot roll","10 unidades",[["Hot maki","","21,90"],["Hot salmão","Sem arroz","26,90"],["Hot ebi","Camarão","24,90"],["Hot Luisinho","Salmão cru e raspas de limão","22,90"],["Big hot","Alho poró, doritos ou couve","29,90"],["Hot do Posto","3 recheios em cima","22,90"]]],
+["Niguiri","6 un / 10 un",[["Salmão","","16,50 / 26,50"],["Salmão maçaricado","","18,50 / 28,50"],["Niguiri premium","","21,90 / 29,90"]]],
+["Uramaki","10 unidades",[["Filadélfia","","22,90"],["Salmão grelhado","","23,90"],["Uranachos","","23,90"],["Uramaki ebi","","24,90"],["Salmão lemon","","22,90"],["Uramaki fruta","Morango com chocolate","20,90"],["Uramaki skin","","20,90"],["Califórnia","","20,90"],["Uramaki baterá","Alho poró","24,90"]]],
+["Hossomaki","8 unidades",[["Salmão","","15,90"],["Pepino","","11,90"],["Kani","","12,90"]]],
+["Joe","6 un / 10 un",[["Salmão cru","","18,90 / 29,90"],["Salmão maçaricado","","19,90 / 32,50"],["Camarão","","20,90 / 34,90"],["Pepino","","14,90 / 24,90"],["Crispy","Salmão, cream cheese e couve crispy","19,90 / 30,90"],["Doritos","","19,90 / 30,90"],["Eby Joe","Camarão empanado e frito","20,90 / 32,90"],["Joe especial","Pimenta biquinho","19,90 / 30,90"]]],
+["Sashimi","8 un / 15 un",[["Salmão","","28,90 / 49,90"],["Salmão premium","","32,90 / 54,90"]]]]],
+["Combos",[
+["Combinados","",[["Grelhado 1","Temaki hot, 4 uramaki, 2 Luizinho, 2 niguiri","38,90"],["Individual","10 hot, 4 hossomaki, 4 uramaki, 2 niguiri, 2 Luizinho","46,90"],["Premium","10 hot, 10 uramaki baterá, 2 niguiri, 2 Luizinho, temaki hot","64,90"],["Cocal","6 sashimis, 8 hossomaki, 6 niguiris, 4 Luizinhos","62,90"],["Grelhado 2","2 temaki hot, 10 uramaki, 4 Luizinho, 4 niguiri, 2 harumaki","72,90"],["Posto","10 sashimis, 6 niguiris, 8 hossomaki, 10 uramaki, 4 Luizinhos","89,90"],["Especial","15 sashimis, 8 hossomaki, 10 uramaki, 6 niguiri, 4 Luizinhos, 2 temaki, 10 hot","134,00"],["Favorito","8 sashimis, 8 hot, 8 uramaki","69,90"],["Clássico","Temaki filadélfia, 8 uramaki, 8 hot, 8 hossomaki","68,90"]]]]],
+["Sobremesas e lanches",[
+["Sobremesas","",[["Temaki doce","Morango ou banana com nutella","22,90"],["Joe goiabada (8 un)","Goiaba com chocolate e morango","18,50"],["Hot doce (10 un)","Morango ou banana, chocolate e leite condensado","18,90"]]],
+["Lanches","No pão baguete",[["Filé de frango","Presunto, queijo e salada","23,90"],["Churrasco contrafilé","Presunto, queijo, ovo e salada","28,90"],["Posto Allana","Calabresa e queijo","21,90"]]]]],
+["Bebidas e drinks",[
+["Bebidas","",[["Água sem gás","","4,00"],["Água com gás","","5,00"],["Cerveja long neck","","12,00"],["Refrigerante lata","","6,00"],["H2O","","7,00"]]],
+["Sucos","",[["Acerola","","8,90"],["Morango","","8,90"],["Abacaxi","","8,90"],["Limão","","9,90"],["Maracujá","","8,90"],["Abacaxi com hortelã","","9,90"],["Laranja","","10,90"]]],
+["Drinks","",[["Combo gin","1 Tanqueray 750 ml, 4 Red Bulls e gelo","190,90"],["Combo whisky","1 whisky, 4 Red Bulls e gelo","210,00"],["Gin tônica","","24,90"],["Gin tropical","","24,90"],["Gin melancia","","24,90"],["Gin tônica blue","","24,90"],["Caiproska morango, maracujá, limão ou kiwi","","19,90"],["Mojito Allana","","20,90"],["Aperol spritz","","26,90"],["Sex on the beach","","28,90"],["Espanhola morango ou maracujá","Vinho tinto e leite condensado","26,90"]]],
+["Drinks sem álcool","",[["Coquetel de abacaxi","","18,90"],["Coquetel de morango","","18,90"],["Coquetel de frutas vermelhas","","19,90"],["Milk-shake","Morango, chocolate ou açaí","16,90"],["Mojito Allana","","18,90"],["Soda italiana","","18,90"]]]]]
+];
+var nav=document.getElementById('nav'),m=document.getElementById('m'),h='',n='';
+D.forEach(function(c,i){
+n+='<button data-i="'+i+'"'+(i?'':' class="on"')+'>'+c[0]+'</button>';
+h+='<div class="cat'+(i?' hide':'')+'" data-i="'+i+'">';
+c[1].forEach(function(s){
+h+='<section><h2>'+s[0]+'</h2>'+(s[1]?'<p class="note">'+s[1]+'</p>':'');
+s[2].forEach(function(x){h+='<div class="it"><div><b>'+x[0]+'</b>'+(x[1]?'<small>'+x[1]+'</small>':'')+'</div><span class="pr">R$ '+x[2]+'</span></div>'});
+h+='</section>'});
+h+='</div>'});
+nav.innerHTML=n;m.innerHTML=h;
+var io=new IntersectionObserver(function(es){es.forEach(function(e,k){if(e.isIntersecting){setTimeout(function(){e.target.classList.add('in')},k*40);io.unobserve(e.target)}})},{threshold:.1});
+function watch(){document.querySelectorAll('.it:not(.in)').forEach(function(e){io.observe(e)})}
+watch();
+function show(i){document.querySelectorAll('.cat').forEach(function(c){c.classList.toggle('hide',c.dataset.i!=i)});
+document.querySelectorAll('nav button').forEach(function(b){b.classList.toggle('on',b.dataset.i==i)});
+document.querySelectorAll('.it').forEach(function(e){e.classList.remove('in')});watch();scrollTo({top:document.querySelector('nav').offsetTop,behavior:'smooth'})}
+nav.onclick=function(e){if(e.target.dataset.i!==undefined){document.getElementById('q').value='';filter('');show(e.target.dataset.i)}};
+function filter(v){v=v.toLowerCase().trim();
+document.querySelectorAll('.cat').forEach(function(c){
+if(v){c.classList.remove('hide');document.querySelectorAll('nav button').forEach(function(b){b.classList.remove('on')})}
+var any=false;
+c.querySelectorAll('section').forEach(function(s){var f=false;
+s.querySelectorAll('.it').forEach(function(it){var ok=!v||it.textContent.toLowerCase().indexOf(v)>-1;it.classList.toggle('hide',!ok);if(ok){f=true;it.classList.add('in')}});
+s.classList.toggle('hide',!f);if(f)any=true});
+if(v&&!any)c.classList.add('hide')});
+if(!v)show(0)}
+document.getElementById('q').oninput=function(){filter(this.value)};
+document.getElementById('go').onclick=function(){document.body.classList.remove('home');scrollTo(0,0)};
+document.getElementById('back').onclick=function(){document.body.classList.add('home');scrollTo(0,0)};
+</script>
+</body>
+</html>
